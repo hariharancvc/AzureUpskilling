@@ -8,9 +8,9 @@ app = func.FunctionApp()
 
 # Define an MCP tool trigger that exposes ""summarize_text" to MCP clients.
 # toolProperties defines the input schema: a single "text" string parameter.
-@app.generic_triggr(
+@app.generic_trigger(
         arg_name="context",
-        type=mcpToolTrigger",
+        type="mcpToolTrigger",
         toolName="summarize_text",
         description="Summarizes block of text into key points.",
         toolProperties='[{"propertyName": "text", "propertyType": "string", "description": "The text to summarize"}]'
